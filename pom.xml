@@ -94,7 +94,7 @@
 	    <repository>
 	      <id>nexus</id>
 	      <name>KK FUNDA Releases Nexus Repository</name>
-	      <url>http://3.107.174.119:8081/repository/canon-release/</url>
+	      <url>http://13.237.53.55:8081/repository/canon-release/</url>
 	    </repository>
 	    
 	    <snapshotRepository>
