@@ -100,7 +100,7 @@
 	    <snapshotRepository>
 	      <id>nexus</id>
 	      <name>KK FUNDA Snapshot Nexus Repository </name>
-	      <url>http://3.107.174.119:8081/repository/canon-snapshot/</url>
+	      <url>http://13.237.53.55:8081/repository/canon-snapshot/</url>
 	    </snapshotRepository>
 	    
 	</distributionManagement>
