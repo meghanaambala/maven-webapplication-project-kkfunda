@@ -46,7 +46,7 @@
 <body>
 
 <header>
-     <h1> HI Meghana, WELCOME TO DEVOPS COURSE START ON SEP 25 !! </h1>     
+     <h1> Hi Meghana, WELCOME TO DEVOPS COURSE START ON SEP 25 !! </h1>     
     <h3>Training | Development | Consulting</h3>
 </header>
 
@@ -75,7 +75,7 @@
     <!-- Contact Info -->
     <div class="info-card text-center">
         <img src="images/Family Room with Krishna-Arjuna Painting.png" alt="KK FUNDA Logo" width="120" class="mb-3 rounded-circle shadow">
-        <h4>MEGHANA HERE</h4>
+        <h4>MEGHANA AMBALA</h4>
         <p><b>Address:</b> Hyderabad</p>
         <p><b>Phone:</b> +91-9676831734</p>
         <p><b>Email:</b> <a href="mailto:kkeducationblr@gmail.com">kkeducationblr@gmail.com</a></p>
@@ -91,7 +91,7 @@
 </div>
 
 <footer>
-    <p>© 2024 KK FUNDA Training & Development Center</p>
+    <p>© 2024 ALL THE BEST</p>
     <p><small>Powered by <a href="https://google.com/">KK FUNDA</a></small></p>
 </footer>
 
