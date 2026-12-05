@@ -3,7 +3,7 @@ node{
 	// /var/lib/jenkins/tools/hudson.tasks.Maven_MavenInstallation/maven-3.10.0/bin
 	//maven path =/var/lib/jenkins/tools/hudson.tasks.Maven_MavenInstallation/maven-3.10.0
 	def mavenPath = tool name: "maven-3.10.0"
-Try{
+try{
 	stage('git checkout'){
 	git branch: 'master', url: 'https://github.com/meghanaambala/maven-webapplication-project-kkfunda.git'
 
