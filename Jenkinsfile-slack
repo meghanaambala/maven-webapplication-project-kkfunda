@@ -5,6 +5,7 @@ node{
 	def mavenPath = tool name: "maven-3.10.0"
 try{
 	stage('git checkout'){
+    notifyBuild('Started')
 	git branch: 'master', url: 'https://github.com/meghanaambala/maven-webapplication-project-kkfunda.git'
 
 }
