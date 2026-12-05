@@ -46,7 +46,7 @@
 <body>
 
 <header>
-     <h1> Hi Meghana, WELCOME TO DEVOPS COURSE START ON SEP 25 !! </h1>     
+     <marquee><h1> Hi Meghana, WELCOME TO DEVOPS COURSE START ON SEP 25 !! </h1> </marquee>    
     <h3>Training | Development | Consulting</h3>
 </header>
 
