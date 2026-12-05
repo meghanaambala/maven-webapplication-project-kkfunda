@@ -1,0 +1,48 @@
+pipeline
+{
+agent any
+tools{
+maven "maven-3.10.0"
+}
+stages{
+	stage('checkout'){
+		steps{
+			git branch: 'master', url: 'https://github.com/meghanaambala/maven-webapplication-project-kkfunda.git'		
+		}
+	}
+	stage('compile'){
+		steps{
+			sh "mvn compile"
+		}
+	}
+	stage('build'){
+		steps{
+			sh "mvn clean package"
+		}
+	}
+	stage('Sonar Report'){
+		steps{
+			sh "mvn sonar:sonar"
+		}
+	}
+	stage('upload to nexus'){
+		steps{
+		sh "mvn deploy" 
+		}
+	}
+	stage('deploy tomcat'){
+		steps{
+			sh """
+	curl -u meghana:Megh@1387 \
+	--upload-file /var/lib/jenkins/workspace/WebApplication-Declarative-way-PL/target/maven-web-application.war \
+"http://52.62.156.0:8080/manager/text/deploy?path=/maven-web-application&update=true"
+	"""
+		
+		}
+	}
+	
+	
+
+
+}//stages ends
+}//pipeline ends
